@@ -1,3 +1,23 @@
+CREATE TABLE cards (
+    id UUID PRIMARY KEY,
+    oracle_id UUID NOT NULL,
+    name TEXT NOT NULL,
+    oracle_text TEXT,
+    card_type TEXT,
+    cmc numeric,
+    mana_cost TEXT,
+    rarity VARCHAR(20),
+    set_code VARCHAR(10),
+    is_double_faced BOOLEAN DEFAULT FALSE,
+    front_image_url TEXT NOT NULL,
+    back_image_url TEXT,
+    is_token BOOLEAN DEFAULT FALSE,
+    image_uri TEXT,
+    searchable_text TEXT,
+    raw_data JSONB NOT NULL
+);
+
+
 ```mermaid
 erDiagram
 
@@ -19,13 +39,8 @@ erDiagram
         timestamptz created_at
     }
 
-    GAME_HISTORY {
-        uuid id PK "UUIDv7"
-        text result "Win / Loss"
-    }
-
     USERS {
-        uuid id PK "UUIDv7, D8"
+        uuid id PK "UUIDv7"
         uuid deck_id FK
         uuid card_id FK
 
