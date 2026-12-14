@@ -1,0 +1,117 @@
+Tools:
+
+Node.js
+React/Next.js
+Docker
+GCP
+Terraform
+
+Functional Requirements (Users Shall):
+
+Be able to connect to server from browser client
+Be able to view list of game rooms
+Be able to create game rooms
+Be able to join game rooms
+Be able to set game room settings
+Be able to select deck on game room join
+Be able to set passwords for game rooms
+
+Functional Requirements for Friends (User may):
+
+Add friend
+View list of friends
+Invite friend to room
+View friend decklist
+Remove friend
+Block player 
+Message player
+
+Functional Requirements for Auth (Users can)
+
+Sign in
+Be able to create an account
+Be able to edit account settings
+
+
+Functional Requirements for Deck-Builder (Users can)
+
+Be able to create and save decklists
+Be able to edit saved decklists
+Select extra-zone cards
+
+Functional Requirements-Game Server (User shall):
+
+	Functional Requirements - Deck Action (User Shall): 
+
+Indicate phase changes and which users turn it is
+Search their deck
+Draw a card from their deck
+Draw x cards from their deck
+Look at top x cards from their deck
+Shuffle their deck
+Reorder their hand
+Move cards from any zone to any other zone (from hand to top of library or graveyard etc.)
+	Functional Requirements - Game Actions (User Shall): 
+
+Reveal hidden cards to other users
+Rotate cards orientation
+Put cards into other zones face down or face up
+Give another user control of a card
+Roll x dice
+Flip x coins
+Add counters of varying types to cards
+Track their life
+Add counters to themselves
+Hover cards to see full image
+Spawn token entities
+Make copies of cards
+Untap all cards at once
+Label cards as “Does not untap”
+Indicate cards / draw arrows
+Use an easy mulligan button (Shuffle hand into deck, draw 7)
+Drag cards to change position
+Alert other users of response/no response
+Chat to other users
+Access game action log
+View and edit hotkeys
+Vote kick
+
+
+Dev Features
+
+Data analytics
+Error logging
+
+Database Requirements (Must)
+
+Store user data
+Store card metadata per user
+Store a holistic card database per game
+Enforce mutual exclusion constraints
+Serve as a secondary enforcement of business rules where possible
+Friends table
+
+Nonfunctional Requirements:
+
+	Performance requirements
+Resolve player action between 100ms and 250ms
+User latency below 250ms
+Card information loaded within 2s
+System shall validate deck legality within 2s
+System shall return card search results within 2s
+
+
+
+	Scalability requirements:
+System shall support 100 rooms of 8 players
+System shall isolate rooms
+Stores information of all cards in at least 2 trading card games
+System shall store up to 6 decks per user
+
+	Security Requirements:
+	Reliability Requirements:
+	Availability Requirements:
+	Maintainability Requirements:
+	
+
+
